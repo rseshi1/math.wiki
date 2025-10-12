@@ -8,7 +8,7 @@
 | 5. | $\frac{d}{dx}[c]$ | $\frac{d}{dx}[c] = 0$ | [1-4] |
 | 6. | $\frac{d}{dx}[u^n]$ | $\frac{d}{dx}[u^n] = nu^{n-1}u'$ | [1-4] |
 | 7. | $\frac{d}{dx}[x]$ | $\frac{d}{dx}[x] = 1$ | [1-4] |
-| 8. | $\frac{d}{dx}[\|u\|]$ | $\frac{d}{dx}[|u|] = \frac{u}{|u|}u'$, ($u \ne 0$) | [1-4] |
+| 8. | $\frac{d}{dx}[\|u\|]$ | $\frac{d}{dx}[|u|] = \frac{u}{\|u\|}u'$, ($u \ne 0$) | [1-4] |
 | 9. | $\frac{d}{dx}[\ln u]$ | $\frac{d}{dx}[\ln u] = \frac{u'}{u}$ | [1-4] |
 | 10. | $\frac{d}{dx}[e^u]$ | $\frac{d}{dx}[e^u] = e^u u'$ | [1-4] |
 | 11. | $\frac{d}{dx}[\log_a u]$ | $\frac{d}{dx}[\log_a u] = \frac{u'}{(\ln a)u}$ | [1-4] |
