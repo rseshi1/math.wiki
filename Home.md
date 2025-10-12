@@ -22,6 +22,6 @@
 | 19. | $\frac{d}{dx}[\arcsin u]$ | $\frac{d}{dx}[\arcsin u] = \frac{u'}{\sqrt{1 - u^2}}$ | [1-4] |
 | 20. | $\frac{d}{dx}[\arccos u]$ | $\frac{d}{dx}[\arccos u] = \frac{-u'}{\sqrt{1 - u^2}}$ | [1-4] |
 | 21. | $\frac{d}{dx}[\arctan u]$ | $\frac{d}{dx}[\arctan u] = \frac{u'}{1 + u^2}$ | [1-4] |
-| 22. | $\frac{d}{dx}[\arccot u]$ | $\frac{d}{dx}[\arccot u] = \frac{-u'}{1 + u^2}$ | [1-4] |
-| 23. | $\frac{d}{dx}[\operatorname{arcsec} u]$ | $\frac{d}{dx}[\operatorname{arcsec} u] = \frac{u'}{|u|\sqrt{u^2 - 1}}$ | [1-4] |
-| 24. | $\frac{d}{dx}[\operatorname{arccsc} u]$ | $\frac{d}{dx}[\operatorname{arccsc} u] = \frac{-u'}{|u|\sqrt{u^2 - 1}}$ | [1-4] |
+| 22. | $\frac{d}{dx}[arccot u]$ | $\frac{d}{dx}[arccot u] = \frac{-u'}{1 + u^2}$ | [1-4] |
+| 23. | $\frac{d}{dx}[arcsec u]$ | $\frac{d}{dx}[arcsec u] = \frac{u'}{|u|\sqrt{u^2 - 1}}$ | [1-4] |
+| 24. | $\frac{d}{dx}[arccsc u]$ | $\frac{d}{dx}[arccsc u] = \frac{-u'}{|u|\sqrt{u^2 - 1}}$ | [1-4] |
