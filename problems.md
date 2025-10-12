@@ -1,6 +1,6 @@
 | Rule No. | Practice Question | Sources |
 | :------: | :---------------------------------: | :-----: |
-| **1.** | $\frac{d}{dx}[cu]$ | [1] |
+| **1.** | $\frac{d}{dx}[cu]$ | |
 | **2.** | $\frac{d}{dx}[u \pm v]$ | [1] |
 | **3.** | $\frac{d}{dx}[uv]$ | [1] |
 | **4.** | $\frac{d}{dx}\left[\frac{u}{v}\right]$ | [1] |
